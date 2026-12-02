@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+body { margin: 0; background: #f3f6fb; color: #182338; font-family: Inter, "Segoe UI", Arial, sans-serif; }
+.container { max-width: 900px; margin: 0 auto; padding: 48px 20px; }
+header { margin-bottom: 28px; }
+.eyebrow { color: #3768d8; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 8px 0; font-size: clamp(36px, 7vw, 54px); letter-spacing: -2px; }
+.subtitle { color: #64718a; margin-top: 0; }
+.panel { background: #fff; border: 1px solid #e2e8f2; border-radius: 18px; padding: 24px; margin: 18px 0; box-shadow: 0 8px 28px #263b5c0b; }
+h2 { margin: 0 0 18px; font-size: 20px; }
+form { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+input[type=file] { flex: 1; min-width: 220px; padding: 12px; border: 1px solid #d8e0ed; border-radius: 10px; }
+button, .button { border: 0; border-radius: 10px; padding: 11px 16px; background: #315fce; color: white; font-weight: 700; cursor: pointer; text-decoration: none; font-size: 14px; }
+button:hover, .button:hover { filter: brightness(.95); }
+.hint, .empty, footer { color: #758198; font-size: 13px; }
+.hint { margin-bottom: 0; }
+.notice { padding: 14px 16px; border-radius: 10px; color: #82530a; background: #fff4d9; border: 1px solid #f2dfa9; }
+.messages { margin-bottom: 16px; padding: 4px 16px; border-radius: 10px; background: #e7f7ed; color: #17653a; }
+.section-heading, .file-row, .file-info, .actions { display: flex; align-items: center; }
+.section-heading { justify-content: space-between; }
+.count { font-size: 12px; color: #758198; }
+.file-row { justify-content: space-between; gap: 18px; padding: 15px 0; border-top: 1px solid #edf0f6; }
+.file-info { gap: 12px; min-width: 0; }
+.file-icon { display: grid; place-items: center; width: 42px; height: 42px; background: #edf2ff; color: #315fce; border-radius: 12px; font-size: 22px; }
+.file-info strong { display: block; overflow-wrap: anywhere; }
+.file-info small { display: block; margin-top: 5px; color: #758198; }
+.actions { gap: 8px; }
+.actions form { display: block; }
+.secondary { background: #edf2ff; color: #315fce; }
+.danger { background: #fff0f0; color: #b52c37; }
+footer { text-align: center; padding: 22px; }
+@media (max-width: 600px) { .container { padding: 28px 14px; } .panel { padding: 18px; } .file-row { align-items: flex-start; flex-direction: column; } .actions { align-self: flex-end; } }
